@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SV2-ESPACE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.21/css/intTelInput.min.css">
+</head>
+<body class="fond">
+
+    <!--En tête de mon site-->
+        <header>
+               <div id="header">
+                     <img id="logoSV2" src="./asset/image/logo.png" alt="logo" width="100">
+                     <h2> --SV2-ESPACE--</h2> 
+                                  <!--liens de navigation-->
+
+                                  <!-- Bouton Menu Mobile -->
+                                <div class="menu-toggle" id="menu-toggle">
+                                    <i class="fa-solid fa-bars"></i>
+                                </div>
+
+                         <nav class="navbar">
+                            <ul>
+                                <li> <a href="index.html">Accueil</a> </li>
+                                <li><a href="about.html">A propos</a></li>
+                                <li><a href="help.html">Services</a> </li>
+                                <li><a href="forma.html">Formation</a></li>
+                                <li> <a href="#phone">Contact</a></li>
+                                <a href="#" id="btnConnexion" class="a">Se connecter</a>
+                            </ul>
+
+                         </nav>
+                </div>
+                <!--Section d'inscription-->
+                <div class="boday"><h2>Inscrivez aujourd'hui pour demain meilleurs</h2></div>
+                
+                    <section class="regist">
+                       
+                     <form id="inscriptionForm">
+                        <label for="NOM">Nom et Prénom(s):</label>
+                        <input type="text" id="nom" name="NOM" placeholder="Entrez votre nom et prénom(s)" required> <br><br>
+                            <label for="tel">Téléphone:</label>
+                            <input type="tel" id="telephone" name="telephone" placeholder="Numero de téléphone" required> <br><br>
+                                <label for="date">Date de Naissance:</label>
+                                <input type="date" id="dateNaissance" name="date" placeholder="Entrez votre date de naissance"><br><br>
+                                    <label for="">Pays de Résidence:</label>
+                                       <select id="pays" name="pays" required>
+                                                <option value="">-- pays de naissance --</option>
+                                                <option value="BJ">🇧🇯 Bénin</option>
+                                                <option value="FR">🇫🇷 France</option>
+                                                <option value="CI">🇨🇮 Côte d'Ivoire</option>
+                                                <option value="SN">🇸🇳 Sénégal</option>
+                                                <option value="TG">🇹🇬 Togo</option>
+                                                <option value="CM">🇨🇲 Cameroun</option>
+                                                <option value="NG">🇳🇬 Nigeria</option>
+                                                <option value="GH">🇬🇭 Ghana</option>
+                                                <option value="US">🇺🇸 États-Unis</option>
+                                                <option value="CA">🇨🇦 Canada</option>
+                                                <option value="DE">🇩🇪 Allemagne</option>
+                                                <option value="ES">🇪🇸 Espagne</option>
+                                                <option value="IT">🇮🇹 Italie</option>
+                                                <option value="GB">🇬🇧 Royaume-Uni</option>
+                                                <option value="JP">🇯🇵 Japon</option>
+                                                <option value="CN">🇨🇳 Chine</option>
+                                                <option value="IN">🇮🇳 Inde</option>
+                                                <option value="BR">🇧🇷 Brésil</option>
+                                                <option value="ZA">🇿🇦 Afrique du Sud</option>
+                                                <!-- Ajouter d'autres pays ici -->
+                                            </select> <br><br>
+                                            <label for="">Adresse E-mail</label>
+                                            <input type="email" id="email" name="email" placeholder="exemple@gmail.com"> <br><br>
+                                            <label for="">Formation souhaitez:</label>
+                                            <select name="formation" id="formation">
+                                                 <optgroup label="Développement Web">
+                                                    <option>HTML5 & CSS3</option>
+                                                    <option>JavaScript</option>
+                                                    <option>PHP & MySQL</option>
+                                                    <option>Développement Full Stack</option>
+                                                    <option>WordPress</option>
+                                                </optgroup>
+
+                                                <optgroup label="Programmation">
+                                                    <option>Python</option>
+                                                    <option>Java</option>
+                                                    <option>C / C++</option>
+                                                    <option>C# .NET</option>
+                                                </optgroup>
+
+                                                <optgroup label="Réseaux et Systèmes">
+                                                    <option>Administration Réseau</option>
+                                                    <option>Cisco CCNA</option>
+                                                    <option>Linux</option>
+                                                    <option>Windows Server</option>
+                                                </optgroup>
+
+                                                <optgroup label="Cybersécurité">
+                                                    <option>Initiation à la Cybersécurité</option>
+                                                    <option>Hacking Éthique</option>
+                                                    <option>Sécurité Réseau</option>
+                                                    <option>Tests d'Intrusion</option>
+                                                </optgroup>
+
+                                                <optgroup label="Bureautique">
+                                                    <option>Microsoft Word</option>
+                                                    <option>Microsoft Excel</option>
+                                                    <option>Microsoft PowerPoint</option>
+                                                    <option>Pack Office Complet</option>
+                                                </optgroup>
+
+                                                <optgroup label="Design Graphique">
+                                                    <option>Photoshop</option>
+                                                    <option>Illustrator</option>
+                                                    <option>Canva Pro</option>
+                                                    <option>Montage Vidéo</option>
+                                                </optgroup>
+
+                                                <optgroup label="Base de Données">
+                                                    <option>MySQL</option>
+                                                    <option>SQL Server</option>
+                                                    <option>PostgreSQL</option>
+                                                </optgroup>
+
+                                                <optgroup label="Maintenance">
+                                                    <option>Informatique</option>
+                                            
+                                                </optgroup>
+                                                <optgroup label="Intelligence Artificielle">
+                                                    <option>Introduction à l'IA</option>
+                                                    <option>Machine Learning</option>
+                                                    <option>Deep Learning</option>
+                                                    <option>IA avec Python</option>
+                                                </optgroup>
+                                                   
+                                            </select><br><br>
+
+                                            <label for="">Votre passion en quelleques lignes:</label><br>
+                                            <textarea name="passion" id="passion" cols="30" rows="10">Votre passion</textarea><br><br>
+                                                 <button type="submit">S'inscrire</button>
+                                
+
+
+
+                     </form>
+                    </section>
+        
+<button id="downloadPDF" class="btn-download" style="display: none;">
+    <i class="fa-solid fa-file-pdf"></i>
+    Télécharger mon récapitulatif PDF
+</button>
+<div id="qrcode" style="display:none;"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script src="jspdf.umd.min.js"></script>
+
+<script src="qrcode.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
+                         

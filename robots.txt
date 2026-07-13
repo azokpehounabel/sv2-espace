@@ -1,0 +1,4 @@
+user-agent: *
+Allow: /
+Sitemap:
+https://azokpehounabel.github.io/sv2-espace/sitemap.xml

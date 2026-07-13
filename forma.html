@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SV2-ESPACE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!--En tête de mon site-->
+        <header>
+               <div id="header">
+                     <img id="logoSV2" src="./asset/image/logo.png" alt="logo" width="100">
+                     <h2> --SV2-ESPACE--</h2> 
+                                  <!--liens de navigation-->
+
+                                  <!-- Bouton Menu Mobile -->
+                                <div class="menu-toggle" id="menu-toggle">
+                                    <i class="fa-solid fa-bars"></i>
+                                </div>
+                         <nav class="navbar">
+                            <ul>
+                                <li> <a href="index.html">Accueil</a> </li>
+                                <li><a href="about.html">A propos</a></li>
+                                <li><a href="help.html">Services</a> </li>
+                                <li><a href="forma.html">Formation</a></li>
+                                <li> <a href="#phone">Contact</a></li>
+                                <a href="index.html#btnConnexion" class="a">Se connecter</a>
+                            </ul>
+                         </nav>
+                </div>
+
+                
+</header>
+
+                    <!--Section catalogues-->
+
+                    <Section class="formation">
+                       
+                        <div class="trait1"></div>
+                        <div class="text">
+                            <h1> Catalogue des <br>Formations</h1>
+                            <p>Développez vos compétences techniques avec nos programmes certifiants  conçus par
+                                des experts du secteur. Une approche pratique pour des résultats immédiats.
+                            </p>
+                            </div>
+                    </Section>
+                        <!--lots de formation-->
+                         <!-- FILTRES -->
+    <section class="filters">
+
+        <button class="filter active" data-filter="all">Toutes</button>
+        <button class="filter" data-filter="base">Informatique de base</button>
+        <button class="filter" data-filter="web">Développement Web</button>
+        <button class="filter" data-filter="reseau">Réseaux</button>
+        <button class="filter" data-filter="graphisme">Graphisme</button>
+        <button class="filter" data-filter="bureautique">Bureautique</button>
+
+    </section>
+
+    <!-- FORMATIONS -->
+    <section class="formations">
+
+        <div class="card" data-category="web">
+
+            <div class="image"><img src="./asset/image/web.jfif" alt="" width="100%"></div>
+
+            <span class="category">DÉVELOPPEMENT WEB</span>
+
+            <h3>Maîtrise de React.js</h3>
+
+            <p>
+                Apprenez à construire des interfaces utilisateur modernes
+                et performantes avec le framework leader du marché.
+            </p>
+
+            <div class="meta">
+                <span><i class="far fa-clock"></i> 470 Heures</span>
+                <span><i class="far fa-money-bill-alt"></i> 450 €</span>
+            </div>
+
+             <button><a href="./registered.html#inscriptionForm">S'inscrire</a></button>
+
+        </div>
+
+        <div class="card" data-category="reseau">
+
+            <div class="image"><img src="./asset/image/cisco1.webp" alt="" width="100%"></div>
+
+            <span class="category">RÉSEAUX</span>
+
+            <h3>Administration Cisco CCNA</h3>
+
+            <p>
+                Fondamentaux du routage et de la commutation pour devenir
+                un expert en infrastructure réseau.
+            </p>
+
+            <div class="meta">
+                <span><i class="far fa-clock"></i> 1 440 Heures</span>
+                <span><i class="far fa-money-bill-alt"></i> 400 €</span>
+            </div>
+
+             <button><a href="./registered.html#inscriptionForm">S'inscrire</a></button>
+
+        </div>
+
+        <div class="card" data-category="graphisme">
+
+            <div class="image"> <img src="./asset/image/graphi.jfif" alt="" width="100%"></div>
+
+            <span class="category">GRAPHISME</span>
+
+            <h3>Design UI/UX Expert</h3>
+
+            <p>
+                De la recherche utilisateur au prototypage haute fidélité
+                sur Figma.
+            </p>
+
+            <div class="meta">
+                <span><i class="far fa-clock"></i> 400 Heures</span>
+                <span><i class="far fa-money-bill-alt"></i> 350 €</span>
+            </div>
+
+             <button><a href="./registered.html#inscriptionForm">S'inscrire</a></button>
+
+        </div>
+
+        <div class="card" data-category="bureautique">
+
+            <div class="image"><img src="./asset/image/excel.jfif" alt="" width="100%"></div>
+
+            <span class="category">BUREAUTIQUE</span>
+
+            <h3>Excel Avancé & VBA</h3>
+
+            <p>
+                Automatisez vos tâches quotidiennes et analysez vos données
+                comme un pro.
+            </p>
+
+            <div class="meta">
+                <span><i class="far fa-clock"></i> 400 Heures</span>
+                <span><i class="far fa-money-bill-alt"></i> 300 €</span>
+            </div>
+
+             <button><a href="./registered.html#inscriptionForm">S'inscrire</a></button>
+
+        </div>
+
+        <div class="card" data-category="base">
+
+            <div class="image"> <img src="./asset/image/maintenance.jfif" alt="" width="100%"></div>
+
+            <span class="category">Maintenance informatique</span>
+
+            <h3>Maintenance PC & OS</h3>
+
+            <p>
+                Comprendre le hardware et savoir diagnostiquer les pannes
+                logicielles courantes.
+            </p>
+
+            <div class="meta">
+                <span><i class="far fa-clock"></i> 400 Heures</span>
+                <span><i class="far fa-money-bill-alt"></i> 480 €</span>
+            </div>
+
+             <button><a href="./registered.html#inscriptionForm">S'inscrire</a></button>
+
+        </div>
+
+        <div class="card" data-category="web">
+
+            <div class="image"><img src="./asset/image/python.png" alt="" width="100%"></div>
+
+            <span class="category">DÉVELOPPEMENT WEB</span>
+
+            <h3>Python pour la Data</h3>
+
+            <p>
+                Introduction à la science des données avec les librairies
+                Pandas et NumPy.
+            </p>
+
+            <div class="meta">
+                <span><i class="far fa-clock"></i> 250 Heures</span>
+                <span><i class="far fa-money-bill-alt"></i> 450 €</span>
+            </div>
+
+            <button><a href="./registered.html#inscriptionForm">S'inscrire</a></button>
+
+        </div>
+
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+
+        <div>
+            <h2>Restez informé</h2>
+
+            <p>
+                Recevez nos dernières sessions et promotions directement
+                dans votre boîte mail.
+            </p>
+        </div>
+
+        <form id="newsletterForm">
+
+            <input
+                type="email"
+                placeholder="votre@email.com"
+                required>
+
+            <button>
+                S'abonner
+            </button>
+
+        </form>
+
+    </section>
+
+   
+<!--Footer-->
+                 <footer>
+                
+                <div class="section3">
+
+                    <div class="pied">
+                        <h4>SV2-ESPACE</h4>
+                        Solutions informatiques et formations professionnelles. <br> <br>
+                       <strong>Benin-Cotonou</strong>  <br>
+                       <strong>Godomey</strong>  <br> <br>
+                        <a href="mailto:sv2espace@gmail.com"> <i class="fa-solid fa-envelope"></i>  sv2espace@gmail.com</a>
+                    </div>
+
+                    <div class="pied">
+                      
+                       <ul>
+                               <h4> Navigation </h4> <br>
+                                   <a href="index.html">Accueil</a> <br>
+                                   <a href="help.html">Services</a> <br>
+                                    <a href="about.html">A propos</a><br>
+                                   <a href="forma.html">Formation</a><br>
+                                   <a href="">Contact</a><br>
+                            </ul>
+                    </div>
+                        
+                    <div class="pied">
+                        <h4 id="phone">Téléphone</h4>
+                        <a href="https://wa.me/2290143760102"><i class="fa-brands fa-whatsapp"></i>  +229 0143760102</a> <br> <br>
+                       <a href="tel:+229 0196117844"><i class="fa-solid fa-phone"></i>  +229 0196117844</a>
+                    </div>
+
+                    <div class="pied">
+                       <h4>Suivez-nous</h4>
+                            <a href="https://www.facebook.com/profile.php?id=100080264899133">
+                                <i class="fa-brands fa-facebook"></i> FaceBook</a><br> <br>
+                            <a href=""> <i class="fa-brands fa-instagram"></i> Instagram</a> <br> <br>
+                            <a href=""><i class="fa-brands fa-twitter"></i> Twitter</a><br> <br>
+                            <a href=""><i class="fa-brands fa-youtube"></i> Youtube</a>
+
+
+                    </div>
+                   
+                   
+                </div>
+                 <!--Ajouter le copyright en bas-->
+                    <div class="copyright">
+                         @ 2026 SV2-ESPACE - Tous droits réservés. <a href="#header"><i class="fas fa-arrow-up"></i> Aller en haut</a>
+                    </div>
+            </footer>
+    
+<button id="downloadPDF" class="btn-download" style="display: none;">
+    <i class="fa-solid fa-file-pdf"></i>
+    Télécharger mon récapitulatif PDF
+</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script src="jspdf.umd.min.js"></script>
+
+<script src="qrcode.min.js"></script>
+
+<script src="script.js"></script>
+</body>
