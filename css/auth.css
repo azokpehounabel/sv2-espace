@@ -1,0 +1,865 @@
+/* ==========================================
+   SV2-ESPACE
+   AUTHENTIFICATION
+   REGISTER / LOGIN
+   RESPONSIVE DESIGN
+========================================== */
+
+
+/* =========================
+   RESET
+========================= */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+    overflow-x:hidden;
+
+}
+
+
+
+
+/* =========================
+   BACKGROUND
+========================= */
+
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    linear-gradient(
+    135deg,
+    #020617,
+    #1e3a8a,
+    #2563eb
+    );
+
+    z-index:-1;
+
+}
+
+
+
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+
+.container{
+
+
+    width:100%;
+
+    max-width:1100px;
+
+    display:flex;
+
+    overflow:hidden;
+
+    border-radius:25px;
+
+
+    background:
+    rgba(255,255,255,0.15);
+
+
+    backdrop-filter:blur(15px);
+
+
+    border:
+    1px solid rgba(255,255,255,.2);
+
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.35);
+
+
+    animation:
+    show .8s ease;
+
+
+}
+
+
+
+@keyframes show{
+
+
+from{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+}
+
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+
+.left{
+
+
+    width:40%;
+
+
+    padding:50px;
+
+
+    color:white;
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    text-align:center;
+
+
+}
+
+
+
+.logo{
+
+
+    width:130px;
+
+
+    height:130px;
+
+
+    object-fit:contain;
+
+
+    margin-bottom:25px;
+
+
+    filter:
+    drop-shadow(0 10px 20px rgba(0,0,0,.3));
+
+
+}
+
+
+
+.left h1{
+
+
+    font-size:38px;
+
+
+    letter-spacing:2px;
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+.left p{
+
+
+    font-size:16px;
+
+
+    line-height:1.8;
+
+
+}
+
+
+
+
+
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+
+.right{
+
+
+    width:60%;
+
+
+    background:white;
+
+
+    padding:45px;
+
+
+}
+
+
+
+
+
+
+/* =========================
+   TITLE
+========================= */
+
+
+form h2{
+
+
+    text-align:center;
+
+
+    color:#1e3a8a;
+
+
+    font-size:30px;
+
+
+    margin-bottom:10px;
+
+
+}
+
+
+
+.subtitle{
+
+
+    text-align:center;
+
+
+    color:#666;
+
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   INPUT
+========================= */
+
+
+.input-box{
+
+
+    position:relative;
+
+
+    margin-bottom:18px;
+
+
+}
+
+
+
+
+.input-box i{
+
+
+    position:absolute;
+
+
+    left:15px;
+
+
+    top:50%;
+
+
+    transform:translateY(-50%);
+
+
+    color:#1e3a8a;
+
+
+}
+
+
+
+
+
+.input-box input,
+.input-box select{
+
+
+    width:100%;
+
+
+    padding:15px 45px;
+
+
+    border-radius:12px;
+
+
+    border:1px solid #ddd;
+
+
+    outline:none;
+
+
+    background:#f8fafc;
+
+
+    color:#111827;
+
+
+    font-size:15px;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.input-box input:focus,
+.input-box select:focus{
+
+
+    border-color:#2563eb;
+
+
+    box-shadow:
+    0 0 10px rgba(37,99,235,.25);
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+   PASSWORD
+========================= */
+
+
+.password-box
+.toggle-password{
+
+
+    position:absolute;
+
+
+    right:15px;
+
+
+    top:50%;
+
+
+    transform:translateY(-50%);
+
+
+    cursor:pointer;
+
+
+    color:#555;
+
+
+}
+
+
+
+
+
+
+/* =========================
+   CHECKBOX
+========================= */
+
+
+.checkbox{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:10px;
+
+
+    margin:20px 0;
+
+
+    font-size:14px;
+
+
+}
+
+
+
+.checkbox input{
+
+
+    width:17px;
+
+
+    height:17px;
+
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   BUTTON
+========================= */
+
+
+button{
+
+
+    width:100%;
+
+
+    padding:15px;
+
+
+    border:none;
+
+
+    border-radius:30px;
+
+
+    cursor:pointer;
+
+
+    color:white;
+
+
+    font-size:16px;
+
+
+    font-weight:600;
+
+
+    background:
+    linear-gradient(
+    135deg,
+    #1e3a8a,
+    #2563eb
+    );
+
+
+    transition:.4s;
+
+
+}
+
+
+
+button:hover{
+
+
+    transform:translateY(-3px);
+
+
+    box-shadow:
+    0 10px 25px rgba(37,99,235,.4);
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+   LOGIN LINK
+========================= */
+
+
+.login-link{
+
+
+    text-align:center;
+
+
+    margin-top:25px;
+
+
+    color:#555;
+
+
+}
+
+
+
+.login-link a{
+
+
+    color:#1e3a8a;
+
+
+    font-weight:600;
+
+
+    text-decoration:none;
+
+
+}
+
+
+
+
+
+
+
+/* ==================================
+   TABLETTE
+================================== */
+
+
+@media(max-width:900px){
+
+
+
+.container{
+
+
+    flex-direction:column;
+
+
+}
+
+
+
+
+.left,
+.right{
+
+
+    width:100%;
+
+
+}
+
+
+
+
+.left{
+
+
+    padding:35px;
+
+
+}
+
+
+
+
+.left h1{
+
+
+    font-size:30px;
+
+
+}
+
+
+
+}
+
+
+
+
+
+
+
+
+/* ==================================
+   MOBILE
+================================== */
+
+
+@media(max-width:600px){
+
+
+
+body{
+
+
+    padding:15px;
+
+
+    align-items:flex-start;
+
+
+}
+
+
+
+
+.container{
+
+
+    margin-top:20px;
+
+
+    border-radius:20px;
+
+
+}
+
+
+
+
+
+
+.left{
+
+
+    padding:30px 20px;
+
+
+}
+
+
+
+.logo{
+
+
+    width:90px;
+
+
+    height:90px;
+
+
+}
+
+
+
+
+.left h1{
+
+
+    font-size:24px;
+
+
+}
+
+
+
+.left p{
+
+
+    font-size:13px;
+
+
+}
+
+
+
+
+
+.right{
+
+
+    padding:25px 18px;
+
+
+}
+
+
+
+
+form h2{
+
+
+    font-size:23px;
+
+
+}
+
+
+
+
+.subtitle{
+
+
+    font-size:13px;
+
+
+}
+
+
+
+
+.input-box input,
+.input-box select{
+
+
+    padding:13px 38px;
+
+
+    font-size:14px;
+
+
+}
+
+
+
+
+
+button{
+
+
+    padding:13px;
+
+
+    font-size:15px;
+
+
+}
+
+
+
+
+.checkbox{
+
+
+    font-size:12px;
+
+
+    align-items:flex-start;
+
+
+}
+
+
+
+.login-link{
+
+
+    font-size:13px;
+
+
+}
+
+
+
+}
+
+
+
+
+
+
+
+
+/* ==================================
+   PETITS TELEPHONES
+================================== */
+
+
+@media(max-width:350px){
+
+
+
+.left h1{
+
+
+    font-size:21px;
+
+
+}
+
+
+
+.right{
+
+
+    padding:20px 12px;
+
+
+}
+
+
+
+.input-box input,
+.input-box select{
+
+
+    font-size:13px;
+
+
+}
+
+
+
+}

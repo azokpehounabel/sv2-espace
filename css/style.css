@@ -813,7 +813,7 @@ background: #c0bef1;
 /*page d'inscription*/
 
 .fond{
-    background-image: url("./asset/image/IMG_20260709_092152_883.png");
+    background-image: url("../asset/image/IMG_20260709_092152_883.png");
 }
 .boday{
     background:linear-gradient(135deg,rgb(137, 137, 247),rgb(172, 245, 172) ) ;
@@ -996,7 +996,7 @@ nav ul li a.active{
         top:80px;
         left:0;
         width:100%;
-        background:#111;
+        background:#0A3D62;
         display:none;
         z-index:1000;
     }
@@ -1021,7 +1021,7 @@ nav ul li a.active{
 
 
     .navbar a{
-        color:rgb(68, 9, 231);
+        color:white;
         text-decoration:none;
     }
 
@@ -1065,7 +1065,7 @@ margin:10px 0;
 .a{
 
 margin-top:15px;
-
+background:rgb(187, 213, 235); ;
 display:inline-block;
 
 }
